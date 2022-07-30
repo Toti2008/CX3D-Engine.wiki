@@ -5,6 +5,9 @@ this is the first version and its open to modding, **just leave my name in the .
 **THIS IS A WIP**
 # Modding
 
+**this is how to download open gl to start modding**
+https://www.youtube.com/watch?v=RTk6W67dyR4&t=0s&ab_channel=3DSage
+
 **All of the modding and mapping instructions are in the .c file**
 
 # Adding new textures.
