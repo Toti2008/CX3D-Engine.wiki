@@ -1,5 +1,8 @@
 Welcome to the CX3D-Engine wiki!
-
+# about the engine
+This is a simple raycasting engine that im working on, im going to implement level editors and more complex levels with height and stuff like that
+this is the first version and its open to modding, **just leave my name in the .c file**
+**THIS IS A WIP**
 # Modding
 
 **All of the modding and mapping instructions are in the .c file**
