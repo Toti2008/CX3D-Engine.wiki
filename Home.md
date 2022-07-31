@@ -24,3 +24,7 @@ int (texturename)[]=
 };
 
 **and leave a new empty line**
+
+# Version 2 Development
+
+Version 2 is still in development it will feature a level editor height and stuff like that.
