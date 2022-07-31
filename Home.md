@@ -27,4 +27,4 @@ int (texturename)[]=
 
 # Version 2 Development
 
-Version 2 is still in development it will feature a level editor height and stuff like that.
+**Version 2 is still in development** it will feature a level editor height and stuff like that.
