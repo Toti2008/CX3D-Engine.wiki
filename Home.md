@@ -1,6 +1,6 @@
 Welcome to the CX3D-Engine wiki!
 # about the engine
-This is a simple lightweight game engine that im working on, im going to implement level editors and more complex levels with height and stuff like that
+This is a simple lightweight **open gl** game engine that im working on, im going to implement level editors and more complex levels with height and stuff like that
 this is the first version and its open to modding, **just leave my name in the .c file**
 
 Im going to make a couple of versions of this engine, like the v2 engine that im working on too
